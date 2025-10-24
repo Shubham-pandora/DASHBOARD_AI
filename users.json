@@ -1,0 +1,28 @@
+{
+  "admin": {
+    "username": "admin",
+    "password_hash": "pbkdf2:sha256:600000$W1FTvRFTRiD3vkUN$7411d8e4bec41f98cda8d9fb5c6f27aefac18730f566c1e5fb214ce415aed9d1",
+    "role": "admin",
+    "created_at": "2025-10-10T13:05:22.402077",
+    "password_changed_at": "2025-10-10T13:08:02.848647"
+  },
+  "shubham": {
+    "username": "shubham",
+    "password_hash": "pbkdf2:sha256:600000$4C83HxakKtMBppOk$79d821a57158632bacb8d841de7fd9d4a2b75495d77fe1510485b6d008414bcb",
+    "role": "viewer",
+    "created_at": "2025-10-10T13:06:19.518518",
+    "password_changed_at": "2025-10-10T13:06:38.748351"
+  },
+  "qa": {
+    "username": "qa",
+    "password_hash": "pbkdf2:sha256:600000$33VOA7ysg7sBZXNd$24f3931dcb7f25908c0b6d62cf677fdf44da17a331d14fefd320819046f7880e",
+    "role": "operator",
+    "created_at": "2025-10-10T13:28:11.609954"
+  },
+  "naveen": {
+    "username": "naveen",
+    "password_hash": "pbkdf2:sha256:600000$kPbyCLfEnMBw4nUH$db9367b942b06a83aaeef0982f048dc17c5c14f9f0a416adae192839a2c98ff5",
+    "role": "operator",
+    "created_at": "2025-10-15T11:45:21.848608"
+  }
+}

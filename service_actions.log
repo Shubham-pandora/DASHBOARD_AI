@@ -1,0 +1,36 @@
+2025-10-24 18:29:21,569 - INFO - API REQUEST: STOP ACD Engine on 10.30.48.191
+2025-10-24 18:29:21,569 - INFO - API URL: http://10.30.48.171:5002/api/service/manage/10.30.48.191/acdengine/stop/text
+2025-10-24 18:29:21,569 - INFO - Parameters: host_ip=10.30.48.191, service=ACD Engine (acdengine), action=stop
+2025-10-24 18:29:21,570 - INFO - Sending GET request to: http://10.30.48.171:5002/api/service/manage/10.30.48.191/acdengine/stop/text
+2025-10-24 18:29:25,153 - INFO - API RESPONSE: Status 200 (took 3.58s)
+2025-10-24 18:29:25,154 - INFO - Content-Type: text/plain; charset=utf-8
+2025-10-24 18:29:25,154 - INFO - Content-Length: 5591
+2025-10-24 18:29:25,155 - INFO - Response preview: [0;36m[2025-10-24 05:59:23][20251024_055923_1466735][INFO][0m Arguments parsed - Host: 10.30.48.19...
+2025-10-24 18:29:25,156 - INFO - SUCCESS: stop ACD Engine on 10.30.48.191
+2025-10-24 18:29:44,156 - INFO - API REQUEST: DEPLOY 3PCC on 10.30.48.166
+2025-10-24 18:29:44,156 - INFO - API URL: http://10.30.48.171:5002/api/service/manage/10.30.48.166/3pcc/deploy/text
+2025-10-24 18:29:44,156 - INFO - Parameters: host_ip=10.30.48.166, service=3PCC (3pcc), action=deploy
+2025-10-24 18:29:44,156 - INFO - Sending GET request to: http://10.30.48.171:5002/api/service/manage/10.30.48.166/3pcc/deploy/text
+2025-10-24 18:29:47,326 - INFO - API RESPONSE: Status 400 (took 3.17s)
+2025-10-24 18:29:47,326 - INFO - Content-Type: text/html; charset=utf-8
+2025-10-24 18:29:47,326 - INFO - Content-Length: 60
+2025-10-24 18:29:47,326 - ERROR - FAILED: deploy 3PCC on 10.30.48.166 - HTTP 400
+2025-10-24 18:29:47,326 - ERROR - Error response: Invalid action. Must be one of: status, start, stop, restart
+2025-10-24 18:29:55,342 - INFO - API REQUEST: STOP ACD Engine on 10.30.48.165
+2025-10-24 18:29:55,343 - INFO - API URL: http://10.30.48.171:5002/api/service/manage/10.30.48.165/acdengine/stop/text
+2025-10-24 18:29:55,343 - INFO - Parameters: host_ip=10.30.48.165, service=ACD Engine (acdengine), action=stop
+2025-10-24 18:29:55,343 - INFO - Sending GET request to: http://10.30.48.171:5002/api/service/manage/10.30.48.165/acdengine/stop/text
+2025-10-24 18:30:53,083 - INFO - API RESPONSE: Status 200 (took 57.74s)
+2025-10-24 18:30:53,083 - INFO - Content-Type: text/plain; charset=utf-8
+2025-10-24 18:30:53,083 - INFO - Content-Length: 9632
+2025-10-24 18:30:53,083 - INFO - Response preview: [0;36m[2025-10-24 05:59:57][20251024_055957_1467767][INFO][0m Arguments parsed - Host: 10.30.48.16...
+2025-10-24 18:30:53,084 - INFO - SUCCESS: stop ACD Engine on 10.30.48.165
+2025-10-24 18:32:22,543 - INFO - API REQUEST: START ACD Engine on 10.30.48.165
+2025-10-24 18:32:22,543 - INFO - API URL: http://10.30.48.171:5002/api/service/manage/10.30.48.165/acdengine/start/text
+2025-10-24 18:32:22,543 - INFO - Parameters: host_ip=10.30.48.165, service=ACD Engine (acdengine), action=start
+2025-10-24 18:32:22,543 - INFO - Sending GET request to: http://10.30.48.171:5002/api/service/manage/10.30.48.165/acdengine/start/text
+2025-10-24 18:33:12,125 - INFO - API RESPONSE: Status 200 (took 49.58s)
+2025-10-24 18:33:12,125 - INFO - Content-Type: text/plain; charset=utf-8
+2025-10-24 18:33:12,125 - INFO - Content-Length: 9539
+2025-10-24 18:33:12,125 - INFO - Response preview: [0;36m[2025-10-24 06:02:24][20251024_060224_1472997][INFO][0m Arguments parsed - Host: 10.30.48.16...
+2025-10-24 18:33:12,125 - INFO - SUCCESS: start ACD Engine on 10.30.48.165

@@ -1,0 +1,4 @@
+ nohup python3 dashboard_server.py > dashboard.log 2>&1 &
+
+
+ nohup python3  runn.py   > runn.log 2>&1 &
